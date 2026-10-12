@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "sonilo-platform": {
+      "serverUrl": "https://api.sonilo.com/mcp"
+    }
+  }
+}

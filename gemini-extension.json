@@ -1,0 +1,10 @@
+{
+  "name": "sonilo",
+  "version": "1.0.0",
+  "description": "Generate licensed music, sound effects, mixed videos, translated subtitles, and dubbing with Sonilo Platform. Works from text, a video URL, or a local file.",
+  "mcpServers": {
+    "sonilo-platform": {
+      "httpUrl": "https://api.sonilo.com/mcp"
+    }
+  }
+}
