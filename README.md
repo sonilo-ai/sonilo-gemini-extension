@@ -82,8 +82,7 @@ name, which is why it appears there as `sonilo_sonilo-platform`.
 - Place sound effects at specified times
 - Duck music under voice audio
 - Review translated subtitles before dubbing into the requested languages
-- Use an eligible account's 15-second dubbing preview, then request a full video
-- Inspect current USD cash balance, account services, trial allowance, and historical usage
+- Inspect current USD cash balance, account services, and historical usage
 - Retrieve an existing generation after waiting or a timeout without resubmission
 
 Features depend on the connected hosted tool schemas and account access.
@@ -105,17 +104,18 @@ uploads only the file you asked it to process.
 - "Give me three music choices for this 30-second café ad: `<video URL>`"
 - "Generate 30 seconds of jazz with separate drums and bass tracks."
 - "Translate `./ep1.mp4` into English subtitles first. I will correct the product names before dubbing."
-- "Let me try English dubbing for free: `<video URL>`"
-- "What is my cash balance, and how many free text-to-music runs remain?"
+- "Dub this demo into English: `<video URL>`"
+- "What is my cash balance?"
 
 Media URLs must be public HTTPS links. The agent returns actual result
-links for previews, subtitles, videos, variants, and stems.
+links for subtitles, videos, variants, and stems.
 
 ## Billing
 
 Generation, transcription, dubbing, and video-analysis tools can consume
-existing account credits. Available free runs depend on the service and
-account; dubbing previews require one target language and no supplied script.
+your account balance. New accounts get $1 in free credit for signing up with a
+verified email, no card needed. Until money is added, it works for music and
+sound effects, not for video translation, subtitles, or video analysis.
 Multiple music variants and multi-language dubbing can cost more. Account,
 task, and upload tools (`get_account_services`, `get_usage`,
 `get_generation_task`, `create_upload_url`) never incur a charge. Paid tools
